@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Swaminarayan University | Home</title>
+
+    <style>
+/* ================= PREMIUM TOP BAR ================= */
+
+.topbar {
+    position: relative;
+    top: 0;
+    z-index: 2000;
+    width: 100%;
+    padding: 14px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: linear-gradient(270deg, #4c3b8f, #1e3a8a, #f59e0b);
+    background-size: 400% 400%;
+    animation: gradientMove 8s ease infinite;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    color: white;
+    font-size: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Left Section */
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.follow-text {
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Social Icons */
+.social-icon {
+    width: 38px;
+    height: 38px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    transition: 0.4s ease;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.social-icon:hover {
+    background: white;
+    color: #4c3b8f;
+    transform: translateY(-4px) scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Right Section */
+.topbar-right {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-item:hover {
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+.contact-divider {
+    width: 1px;
+    height: 22px;
+    background: rgba(255,255,255,0.4);
+}
+
+/* Slide-down Animation */
+.topbar {
+    animation: slideDown 0.8s ease forwards, gradientMove 8s ease infinite;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .topbar {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .topbar-right {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-divider {
+        display: none;
+    }
+}
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            min-height: 100vh;
+        }
+
+        /* ---------------- NAVBAR ---------------- */
+        nav {
+            background: white;
+            display: flex;
+            height: 80px;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 5%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo img {
+            height: 80px;
+            width: 230px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #1e293b;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .menu-link {
+            text-decoration: none;
+            color: #1e293b;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .menu-text {
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: -5px;
+        }
+
+        .menu-icon {
+            font-size: 30px;
+        }
+
+        .menu-link:hover {
+            color: #38bdf8;
+            transform: translateY(-2px);
+        }
+
+      
+        /* ---------------- RESPONSIVE ---------------- */
+
+        @media (max-width: 992px) {
+            .hero-section {
+                flex-wrap: wrap;
+                height: auto;
+            }
+
+            .hero-box {
+                width: 50%;
+                height: 300px;
+                border-right: none;
+                border-bottom: 2px solid white;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero-box {
+                width: 100%;
+                height: 250px;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+
+          .MAIN {
+    padding: 40px 5%;
+    background-color: #ffffff;
+}
+
+.MAIN h1 {
+    font-size: 32px;
+    color: #fc7d06;
+    margin-bottom: 15px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+
+
+
+.page-banner {
+    position: relative;
+    background: url('') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-banner .overlay {
+    background: rgba(0, 0, 0, 0.6); /* dark overlay */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-banner .content {
+    text-align: center;
+    color: #fff;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 16px;
+}
+
+.page-banner a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.page-banner span {
+    color: orange;
+}
+
+
+
+
+
+.sankalp-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    line-height: 1.8;
+}
+
+.sankalp-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+/* Header Styling */
+.sankalp-header {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.sankalp-title {
+    font-size: 30px;
+    color: #002e5b;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sankalp-title .highlight {
+    color: #f39c12; /* Gold accent */
+    display: block;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Content Grid */
+.sankalp-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.sankalp-body {
+    color: #444;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.sankalp-body p {
+    margin-bottom: 25px;
+}
+
+.gold-text {
+    color: #c98e1d; /* Refined dark gold */
+    font-weight: 600;
+}
+
+/* Leadership Box styling */
+.leadership-box {
+     background-color: #f8fafc;
+    border-radius: 8px;
+    overflow: hidden; /* Clips the image if needed */
+    border-left: 5px solid #002e5b;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.leader-name {
+     font-size: 18px;
+    color: #002e5b;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.leader-role {
+   font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+/* Image Wrapper */
+.leader-image-wrapper {
+    width: 100%;
+    padding: 20px 20px 0 20px; /* Spacing around the photo */
+    text-align: center;
+}
+
+.leader-photo {
+    width: 100%;
+    max-width: 250px; /* Prevents the image from being too large */
+    height: auto;
+    border-radius: 4px;
+    border: 3px solid #fff; /* White frame effect */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Text area inside sidebar */
+.leader-info {
+    padding: 25px;
+}
+
+/* Responsive Fix */
+@media (max-width: 992px) {
+    .sankalp-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .leadership-box {
+        margin-top: 20px;
+    }
+}
+
+
+
+
+
+
+
+/* Footer Styles */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            min-height: 100vh;
+        }
+
+        /* ================= FOOTER STYLE ================= */
+
+        .university-footer {
+            background: #0b2d5c;
+            color: white;
+            padding: 60px 5% 20px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-logo {
+            width: 220px;
+            margin-bottom: 20px;
+        }
+
+        .footer-col h3 {
+            margin-bottom: 20px;
+            font-size: 20px;
+            position: relative;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            width: 50px;
+            height: 3px;
+            background: orange;
+            display: block;
+            margin-top: 8px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            text-decoration: none;
+            color: #d1d5db;
+            transition: 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: orange;
+            padding-left: 5px;
+        }
+
+        .contact-item {
+            margin-bottom: 15px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .qr-code {
+            width: 130px;
+            border: 5px solid #1e3a8a;
+            border-radius: 15px;
+            margin-top: 15px;
+        }
+
+        /* ✅ NEW QR ROW STYLE */
+        .qr-container {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .qr-item {
+            text-align: center;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 15px;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
+        /* ---------------- RESPONSIVE ---------------- */
+
+        @media (max-width: 992px) {
+            .hero-section {
+                flex-wrap: wrap;
+                height: auto;
+            }
+
+            .hero-box {
+                width: 50%;
+                height: 300px;
+                border-right: none;
+                border-bottom: 2px solid white;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero-box {
+                width: 100%;
+                height: 250px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            /* ✅ QR responsive */
+            .qr-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        .MAIN {
+            padding: 40px 5%;
+            background-color: #ffffff;
+        }
+
+        .MAIN h1 {
+            font-size: 32px;
+            color: #fc7d06;
+            margin-bottom: 15px;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+
+
+
+
+    </style>
+</head>
+
+<body>
+     <!-- ================= TOP BAR ================= -->
+<!-- ================= PREMIUM TOP BAR ================= -->
+<div class="topbar">
+
+    <div class="topbar-left">
+        <span class="follow-text">Follow Us</span>
+
+        <a href="#" class="social-icon">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="social-icon">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#" class="social-icon">
+            <i class="fab fa-youtube"></i>
+        </a>
+    </div>
+
+   <div class="topbar-right">
+
+    <a href="mailto:info@swaminarayanuniversity.ac.in" class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>info@swaminarayanuniversity.ac.in</span>
+    </a>
+
+    <div class="contact-divider"></div>
+
+    <a href="tel:+916357675561" class="contact-item">
+        <i class="fas fa-phone-alt"></i>
+        <span>+91 63576 75561/2/3</span>
+    </a>
+
+</div>
+</div>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">
+            <img src="\university.png" alt="University Logo">
+        </div>
+
+        <ul>
+           <li><a href="index.html">Home</a></li>
+            <li><a href="/Dashboard/Admissions/Contact_Admission_office.html">Contact</a></li>
+            <li><a href="index.html">Kalol</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <a href="\Dashboard\Dashboard.html" class="menu-link">
+                <span class="menu-text">Menu</span>
+                <span class="menu-icon">&#9776;</span>
+            </a>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+       <section class="page-banner">
+    <div class="overlay">
+        <div class="content">
+            <h1>SANKALP VISION 2030</h1>
+            <p>
+                <a href="#">Home</a> » 
+                <a href="#">About Us</a> » 
+                <a href="#">About SU</a> » 
+                <span>SANKALP VISION 2030</span>
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section class="sankalp-section">
+    <div class="sankalp-container">
+        <div class="sankalp-header">
+            <h2 class="sankalp-title">
+                <span class="highlight">Our Sankalp:</span> The Vision of Dr. Shastri Swami Premswarupdasji
+            </h2>
+        </div>
+
+        <div class="sankalp-grid">
+            <!-- Narrative Area -->
+            <div class="sankalp-body">
+                <p>Swaminarayan University was envisioned as more than just a place of learning—it is a sacred mission to uplift society through <span class="gold-text">value-based education, cutting-edge research, and compassionate service</span>. Rooted in the principles of <strong>Bhakti</strong> and <strong>Seva</strong>, this institution stands as a testament to the belief that true progress happens when knowledge is guided by purpose.</p>
+                
+                <p>With the blessings of Acharyashri Tejendraprasadji Maharaj, the foundation of <span class="gold-text">Shree Swaminarayan Vishwamanglal Gurukul (SSVG)</span> was laid in 1993. That seed has now blossomed into a vibrant university offering <span class="gold-text">world-class education, state-of-the-art infrastructure</span>, and a dynamic ecosystem for <span class="gold-text">innovation and entrepreneurship</span>.</p>
+                
+                <p>Swaminarayan University is also proud to serve society beyond academics. Our on-campus <span class="gold-text">PSM Hospital</span> offers comprehensive <span class="gold-text">healthcare services</span> to students, staff, and the general public.</p>
+                
+                <p>This university is a reflection of a greater purpose—to build individuals who are intellectually strong, ethically grounded, and socially responsible.</p>
+            </div>
+
+            <!-- Leadership Sidebar with Image -->
+            <div class="leadership-box">
+                <!-- NEW: Image Section -->
+                <div class="leader-image-wrapper">
+                    <img src="/president_ssvg.jpg" alt="Dr. Shastri Swami Premswarupdasji" class="leader-photo">
+                </div>
+                
+                <div class="leader-info">
+                    <h3 class="leader-name">DR. SHASTRI SWAMI PREMSWARUPDASJI</h3>
+                    <p class="leader-role"><strong>President:</strong> Swaminarayan University</p>
+                    <p class="leader-role"><strong>Managing Trustee:</strong> Shree Swaminarayan Vishwamanglal Gurukul, Kalol</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ================= FOOTER ================= -->
+<footer class="university-footer">
+
+    <div class="footer-container">
+
+        <!-- COLUMN 1 -->
+        <div class="footer-col">
+            <img src="\university.png" class="footer-logo" alt="University Logo">
+
+            <div class="contact-item">
+                📞 +91-63576 75561/2/3,18002037800
+            </div>
+
+            <div class="contact-item">
+                📍 Shree Swaminarayan Vishwamangal Gurukul,<br>
+                Ahmedabad-Mehsana Highway, At & Po-Saij,<br>
+                Kalol, Dist. Gandhinagar - 382725, Gujarat
+            </div>
+
+            <div class="contact-item">
+                ✉ info@swaminarayanuniversity.ac.in
+            </div>
+        </div>
+
+        <!-- COLUMN 2 -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="/footer/Quick_Links/About_US.html">About Us</a></li>
+                <li><a href="/footer/Quick_Links/FOQ'S.html">FAQ's</a></li>
+                <li><a href="/footer/Quick_Links/Testimonials.html">Testimonials</a></li>
+                <li><a href="/footer/Quick_Links/Term_of_service.html">Terms Of Service</a></li>
+                <li><a href="/footer/Quick_Links/Privacy_Policy.html">Privacy Policy</a></li>
+                <li><a href="/footer/Quick_Links/Update_News.html">Update News</a></li>
+            </ul>
+        </div>
+
+        <!-- COLUMN 3 -->
+        <div class="footer-col">
+            <h3>Our Campus</h3>
+            <ul>
+                <li><a href="/footer/Our_Campus/Campus_safety.html">Campus Safety</a></li>
+                <li><a href="/footer/Our_Campus/Student_activities.html">Student Activities</a></li>
+                <li><a href="/footer/Our_Campus/Academic_department.html">Academic Department</a></li>
+                <li><a href="/footer/Our_Campus/Planning&Administration.html">Planning & Administration</a></li>
+                <li><a href="/footer/Our_Campus/Office_of_the_chancellor.html">Office Of The Chancellor</a></li>
+                <li><a href="/footer/Our_Campus/Facility_services.html">Facility Services</a></li>
+            </ul>
+        </div>
+
+        <!-- COLUMN 4 -->
+        <div class="footer-col">
+            <h3>Admission Enquiry</h3>
+            <p>Scan the QR Code for Admission Enquiry</p>
+
+            <!-- ✅ UPDATED QR SECTION -->
+            <div class="qr-container">
+                <div class="qr-item">
+                    <img src="/footer/adm_qr1.jpeg" class="qr-code" alt="Admission QR">
+                    <p>Admission QR</p>
+                </div>
+
+                <div class="qr-item">
+                    <img src="/footer/adm_qr2.jpg" class="qr-code" alt="Admission QR">
+                    <p>Brochure QR</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Swaminarayan University | All Rights Reserved.
+    </div>
+
+</footer>
+
+    <!-- ================= FOOTER ================= -->
+<script>
+const tabs = document.querySelectorAll('.program-tab');
+const contents = document.querySelectorAll('.program-content');
+
+tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        contents.forEach(content => content.classList.remove('active'));
+
+        const selected = document.getElementById(tab.dataset.tab);
+        selected.classList.add('active');
+    });
+});
+</script>
+</body>
+</html>     

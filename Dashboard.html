@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Dashboard | Swaminarayan University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* ---------------- RESET & HIGH-CLARITY RENDERING ---------------- */
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Change these lines: */
+    -webkit-font-smoothing: auto;
+    -moz-osx-font-smoothing: auto;
+    text-rendering: auto; 
+}
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #fafafa;
+            color: #333;
+            padding: 10px 20px;
+            transition: opacity 0.4s ease;
+        }
+
+        /* ---------------- CLOSE HEADER ---------------- */
+        .close-header {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 10px;
+        }
+
+        .closebtn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 18px;
+            color: #000;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .close-icon {
+            border: 2px solid #000;
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* ---------------- GRID LAYOUT ---------------- */
+        .mega-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 10px;
+        }
+
+        /* ---------------- HEADERS (SHARP & BOLD) ---------------- */
+        h2 {
+            font-family: 'Impact', 'Arial', sans-serif;
+            font-size: 1.3rem;
+            color: #f36d21; /* Sharp Orange */
+            margin-bottom: 5px;
+            font-weight: 200; /* Impact is already bold */
+            letter-spacing: 0.5px;
+        }
+
+        .sub-section-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #5d4037; /* Sharp Dark Brown */
+            margin: 22px 0 10px 0;
+            text-transform: uppercase;
+            border-bottom: 1px solid #e5e5e5;
+            padding-bottom: 2px;
+        }
+
+        /* ---------------- LISTS & LINKS ---------------- */
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            margin-bottom: 4px;
+        }
+
+       ul li a {
+    text-decoration: none;
+    color: #333; /* Darker for better contrast */
+    font-size: 0.90rem;
+    line-height: 1.5;
+    font-weight: 400; /* Added weight for better definition */
+    transition: color 0.2s;
+    display: inline-block;
+}
+
+        ul li a:hover {
+            color: #f36d21;
+        }
+
+        /* ---------------- ACTION BUTTONS (Column 3) ---------------- */
+        .btn-container {
+            margin-top: 25px;
+        }
+
+       .action-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: normal; /* Impact is already bold */
+    border-radius: 5px;
+    font-size: 1.25rem;
+    font-family: 'Impact', sans-serif;
+    letter-spacing: 0.5px; /* Adds breathing room between thick letters */
+    text-shadow: 0px 1px 2px rgba(0,0,0,0.2); /* Helps define edges */
+}
+        .btn-teal { background-color: #38b2ac; }
+        .btn-blue { background-color: #2b308b; }
+        .btn-purple { background-color: #551a8b; }
+        .btn-orange { background-color: #f36d21; }
+
+        .action-btn:hover {
+            filter: brightness(1.1);
+        }
+
+        /* ---------------- FOOTER / SOCIAL ---------------- */
+        .footer-social {
+            margin-top: 40px;
+            padding-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .footer-social span {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-icons a {
+            width: 35px;
+            height: 35px;
+            border: 1px solid #ccc;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: #f36d21;
+            color: white;
+            border-color: #f36d21;
+        }
+
+        /* ---------------- RESPONSIVE ---------------- */
+        @media (max-width: 1200px) {
+            .mega-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .mega-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="close-header">
+        <a href="javascript:void(0)" class="closebtn" onclick="slowClose()">
+            <span>Close</span>
+            <span class="close-icon">&times;</span>
+        </a>
+    </div>
+
+    <div class="mega-grid">
+        
+       <div class="category-column">
+            <h2>The University</h2>
+            <div class="sub-section-title">About SU</div>
+            <ul> 
+                <li><a href="/Dashboard/About_us/About_SU/About_University.html">About University</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/Vission&Mission.html">Vision & Mission</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/President_Message.html">President Message</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/Vice_President_Message.html">Vice President Message</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/ViceChancellor&Registor_Message.html">Vice Chancellor & Registrar Message</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/Objective.html">Objective</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/Milestone.html">Milestones</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/SANKALP-VISION_2030.html">SANKALP-VISION-2030</a></li>
+                <li><a href="/Dashboard/About_us/About_SU/Orfganizational_Structure.html">Organization Structure</a></li>
+                 <li><a href="/Dashboard/About_us/About_SU/Act_Status&Ordinances.html">Acts, Status & Ordinance</a></li>
+
+            </ul>
+
+            <div class="sub-section-title">Authority of University</div>
+            <ul>
+                <li><a href="/Dashboard/About_us/Authority_of_university/Governing_body.html">Governing Body</a></li>
+                <li><a href="/Dashboard/About_us/Authority_of_university/Deans&Directors.html">Deans & Directors</a></li>
+                <li><a href="/Dashboard/About_us/Authority_of_university/Board_of_management.html">Board of Management</a></li>
+                <li><a href="/Dashboard/About_us/Authority_of_university/Academic_council.html">Academic Council</a></li>
+                <li><a href="/Dashboard/About_us/Authority_of_university/University_officers.html">University Officers</a></li>
+            </ul>
+            <div class="sub-section-title">About US</div>
+            <ul>
+            <li><a href="/Dashboard/About_us/All_Committees.html">All Committees</a></li>
+             <li><a href="/Dashboard/About_us/Awards&Achievements.html">Awards & Achievements</a></li>
+             <li><a href="/Dashboard/About_us/Information_submitted_to_UGC.html">Information Submitted to UGC</a></li>
+             <li><a href="/Dashboard/About_us/MoU(S).html">MoU(S)</a></li>
+             <li><a href="/Dashboard/About_us/Recognition&Approvals.html">Recognition & Approvals</a></li>
+            </ul>
+        </div>
+
+        <div class="category-column">
+            <h2>Constituent Institutes</h2>
+            <div class="sub-section-title">Faculties</div>
+            <ul>
+                <li><a href="/Dashboard/Constituent_institutes/Medicine.html">Faculty of Medicine</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Physiotherapy.html">Faculty of Physiotherapy</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Ayurveda.html">Faculty of Ayurveda</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Nursing.html">Faculty of Nursing</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Homeopathy.html">Faculty of Homeopathy</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Engineering.html">Faculty of Engineering</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/IT_AND_Computerscience.html">Faculty of IT & Computer Science</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Professional_Studies.html">Faculty of Professional Studies</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Commerce&Management.html">Faculty of Commerce & Management</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Arts&Humanities.html">Faculty of Arts & Humanities</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Education.html">Faculty of Education</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Pharmacy.html">Faculty of Pharmacy</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Doctoral_Studies.html">Faculty of Doctoral Studies</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Science.html">Faculty of Science</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Law.html">Faculty of Law</a></li>
+                <li><a href="/Dashboard/Constituent_institutes/Post_Doctoral_Studies.html">Faculty of Post Doctoral Studies</a></li>
+            </ul>
+
+            <div class="sub-section-title">Downloads</div>
+            <ul>
+                <li><a href="/Dashboard/Student_Section/Downloads/Circular.html">Circular</a></li>
+                <li><a href="/Dashboard/Student_Section/Downloads/forms.html">Forms</a></li>
+                <li><a href="/Dashboard/Student_Section/Downloads/Notification.html">Notification</a></li>
+                <li><a href="/Dashboard/Student_Section/Downloads/Public_holidays.html">Public Holidays</a></li>
+            </ul>
+
+        </div>
+
+        <div class="category-column">
+            <h2>Admissions</h2>
+            <ul>
+                <li><a href="/Dashboard/Admissions/How_to_apply.html">How To Apply</a></li>
+                <li><a href="/Dashboard/Admissions/Information_booklet.html">Information Booklet</a></li>
+                <li><a href="/Dashboard/Admissions/Schloarship.html">Scholarship</a></li>
+            </ul>
+             <h2>Career Guidelines</h2>
+            <ul>
+                  <li><a href="/Dashboard/Admissions/Carrier_Guidelines/After_10th.html">After 10th</a></li>
+                  <li><a href="/Dashboard/Admissions/Carrier_Guidelines/After_12th.html">After 12th</a></li>
+                    <li><a href="/Dashboard/Admissions/Carrier_Guidelines/lateral_Amission.html">Lateral Admission</a></li>
+            </ul>
+            </ul>
+             <div class="sub-section-title">Student Section</div>
+            <ul>
+                <li><a href="/Dashboard/Student_Section/Academic_Calender.html">Academic Calendars</a></li>
+                <li><a href="/Dashboard/Student_Section/Student_portal.html">Student Portal</a></li>
+                <li><a href="/Dashboard/Student_Section/Online_fee_payment.html">Online Fees Payment</a></li>
+                <li><a href="/Dashboard/Student_Section/training&placement.html">Training & Placements</a></li>
+                <li><a href="/Dashboard/Student_Section/university_institute_transfer_norms.html">Transfer Norms</a></li>
+            </ul> 
+
+            <div class="btn-container">
+                <a href="/Dashboard/Admissions/Online_application_Form.html" class="action-btn btn-teal">Apply Online</a>
+                <a href="/Dashboard/Student_Section/Student_portal.html" class="action-btn btn-blue">My SU Portal</a>
+                <a href="/Dashboard/Life@SU/Campus_tour.html" class="action-btn btn-purple">Campus Tour</a>
+                <a href="/Dashboard/Admissions/Contact_Admission_office.html" class="action-btn btn-orange">Contact Admission Office</a>
+            </div>
+        </div>
+
+        <div class="category-column">
+            <div class="sub-section-title">Examination</div>
+            <ul>
+                <li><a href="/Dashboard/Eamination/exam_rule_and_regulation.html">Exam Rules & Regulation</a></li>
+                <li><a href="/Dashboard/Eamination/view_result.html">View Results</a></li>
+                <li><a href="/Dashboard/Eamination/latest_examination_notification.html">Latest Exam Notifications</a></li>
+                <li><a href="/Dashboard/Eamination/Exam_schedule.html">Exam Schedule</a></li>
+            </ul>
+
+            <div class="sub-section-title">Life @ SU</div>
+            <ul>
+                <li><a href="/Dashboard/Life@SU/Why_su.html">Why SU</a></li>
+                <li><a href="/Dashboard/Life@SU/Events.html">Events</a></li>
+            </ul>
+
+            <div class="sub-section-title">Campus Facilities</div>
+            <ul>
+                <li><a href="/Dashboard/Life@SU/Campus_Facilities/Classes.html">Classes</a></li>
+                <li><a href="/Dashboard/Life@SU/Campus_Facilities/gymnasium.html">Gymnasium</a></li>
+                <li><a href="/Dashboard/Life@SU/Campus_Facilities/hostel_facilities.html">Hostel Facilities</a></li>
+                <li><a href="/Dashboard/Life@SU/Campus_Facilities/Infrastructure.html">Infrastructure</a></li>
+                <li><a href="/Dashboard/Life@SU/Campus_Facilities/Library.html">Library</a></li>
+                <li><a href="/Dashboard/Life@SU/Campus_Facilities/mess.html">Mess</a></li>
+                <li><a href="/Dashboard/Life@SU/Campus_Facilities/transportation.html">Transportation</a></li>
+                        
+            </ul>
+
+            <div class="sub-section-title">Contact Us</div>
+            <div class="footer-social">
+                <span>Connect with us:</span>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fas fa-share-alt"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+          function slowClose() {
+            document.body.style.opacity = "0";
+            setTimeout(function() {
+                window.location.href = "../index.html";
+            }, 400);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Swaminarayan University | Home</title>
+
+    <style>
+/* ================= PREMIUM TOP BAR ================= */
+
+.topbar {
+    position: relative;
+    top: 0;
+    z-index: 2000;
+    width: 100%;
+    padding: 14px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: linear-gradient(270deg, #4c3b8f, #1e3a8a, #f59e0b);
+    background-size: 400% 400%;
+    animation: gradientMove 8s ease infinite;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    color: white;
+    font-size: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Left Section */
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.follow-text {
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Social Icons */
+.social-icon {
+    width: 38px;
+    height: 38px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    transition: 0.4s ease;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.social-icon:hover {
+    background: white;
+    color: #4c3b8f;
+    transform: translateY(-4px) scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Right Section */
+.topbar-right {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-item:hover {
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+.contact-divider {
+    width: 1px;
+    height: 22px;
+    background: rgba(255,255,255,0.4);
+}
+
+/* Slide-down Animation */
+.topbar {
+    animation: slideDown 0.8s ease forwards, gradientMove 8s ease infinite;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .topbar {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .topbar-right {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-divider {
+        display: none;
+    }
+}
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            min-height: 100vh;
+        }
+
+        /* ---------------- NAVBAR ---------------- */
+        nav {
+            background: white;
+            display: flex;
+            height: 80px;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 5%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo img {
+            height: 80px;
+            width: 230px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #1e293b;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .menu-link {
+            text-decoration: none;
+            color: #1e293b;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .menu-text {
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: -5px;
+        }
+
+        .menu-icon {
+            font-size: 30px;
+        }
+
+        .menu-link:hover {
+            color: #38bdf8;
+            transform: translateY(-2px);
+        }
+
+      
+        /* ---------------- RESPONSIVE ---------------- */
+
+        @media (max-width: 992px) {
+            .hero-section {
+                flex-wrap: wrap;
+                height: auto;
+            }
+
+            .hero-box {
+                width: 50%;
+                height: 300px;
+                border-right: none;
+                border-bottom: 2px solid white;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero-box {
+                width: 100%;
+                height: 250px;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+
+          .MAIN {
+    padding: 40px 5%;
+    background-color: #ffffff;
+}
+
+.MAIN h1 {
+    font-size: 32px;
+    color: #fc7d06;
+    margin-bottom: 15px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+
+
+
+.page-banner {
+    position: relative;
+    background: url('') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-banner .overlay {
+    background: rgba(0, 0, 0, 0.6); /* dark overlay */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-banner .content {
+    text-align: center;
+    color: #fff;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 16px;
+}
+
+.page-banner a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.page-banner span {
+    color: orange;
+}
+
+
+
+
+.container {
+            max-width: 1000px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header {
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin: 0;
+        }
+
+        .effective-date {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 4px;
+            margin-top: 40px;
+            font-size: 1.4rem;
+        }
+
+        h3 {
+            color: var(--accent-color);
+            font-size: 1.1rem;
+            margin-top: 25px;
+        }
+
+        p, li {
+            margin-bottom: 15px;
+            text-align: justify;
+            margin-top: 20px;
+            font-size: 0.8rem;
+        }
+
+        ul {
+            padding-left: 0px;
+            margin-top: 10px;
+        }
+
+        .link-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .link-list li {
+            background: var(--bg-light);
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-top: 2px;
+            margin-bottom: 8px;
+        }
+
+        .link-list a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-box {
+            background: #e2e8f0;
+            padding: 20px;
+            border-radius: 6px;
+            margin-top: 40px;
+        }
+
+        .important-note {
+            border: 1px solid #fed7d7;
+            background-color: #fff5f5;
+            padding: 15px;
+            border-radius: 4px;
+            color: #c53030;
+        }
+
+        @media (max-width: 768px) {
+            .container { margin: 10px; padding: 20px; }
+        }
+/* Footer Styles */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            min-height: 100vh;
+        }
+
+        /* ================= FOOTER STYLE ================= */
+
+        .university-footer {
+            background: #0b2d5c;
+            color: white;
+            padding: 60px 5% 20px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-logo {
+            width: 220px;
+            margin-bottom: 20px;
+        }
+
+        .footer-col h3 {
+            margin-bottom: 20px;
+            font-size: 20px;
+            position: relative;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            width: 50px;
+            height: 3px;
+            background: orange;
+            display: block;
+            margin-top: 8px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            text-decoration: none;
+            color: #d1d5db;
+            transition: 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: orange;
+            padding-left: 5px;
+        }
+
+        .contact-item {
+            margin-bottom: 15px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .qr-code {
+            width: 130px;
+            border: 5px solid #1e3a8a;
+            border-radius: 15px;
+            margin-top: 15px;
+        }
+
+        /* ✅ NEW QR ROW STYLE */
+        .qr-container {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .qr-item {
+            text-align: center;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 15px;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
+        /* ---------------- RESPONSIVE ---------------- */
+
+        @media (max-width: 992px) {
+            .hero-section {
+                flex-wrap: wrap;
+                height: auto;
+            }
+
+            .hero-box {
+                width: 50%;
+                height: 300px;
+                border-right: none;
+                border-bottom: 2px solid white;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero-box {
+                width: 100%;
+                height: 250px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            /* ✅ QR responsive */
+            .qr-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        .MAIN {
+            padding: 40px 5%;
+            background-color: #ffffff;
+        }
+
+        .MAIN h1 {
+            font-size: 32px;
+            color: #fc7d06;
+            margin-bottom: 15px;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+
+
+
+
+    </style>
+</head>
+
+<body>
+     <!-- ================= TOP BAR ================= -->
+<!-- ================= PREMIUM TOP BAR ================= -->
+<div class="topbar">
+
+    <div class="topbar-left">
+        <span class="follow-text">Follow Us</span>
+
+        <a href="#" class="social-icon">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="social-icon">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#" class="social-icon">
+            <i class="fab fa-youtube"></i>
+        </a>
+    </div>
+
+   <div class="topbar-right">
+
+    <a href="mailto:info@swaminarayanuniversity.ac.in" class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>info@swaminarayanuniversity.ac.in</span>
+    </a>
+
+    <div class="contact-divider"></div>
+
+    <a href="tel:+916357675561" class="contact-item">
+        <i class="fas fa-phone-alt"></i>
+        <span>+91 63576 75561/2/3</span>
+    </a>
+
+</div>
+</div>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">
+            <img src="\university.png" alt="University Logo">
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="/Dashboard/Admissions/Contact_Admission_office.html">Contact</a></li>
+            <li><a href="index.html">Kalol</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <a href="\Dashboard\Dashboard.html" class="menu-link">
+                <span class="menu-text">Menu</span>
+                <span class="menu-icon">&#9776;</span>
+            </a>
+        </div>
+    </nav>
+
+
+ <section class="page-banner">
+    <div class="overlay">
+        <div class="content">
+            <h1>Privacy Policy</h1>
+            <p>
+                <a href="#">Home</a> » 
+                <a href="#">Quick Links</a> » 
+                <span>Privacy Policy</span>
+            </p>
+        </div>
+    </div>
+</section>
+
+
+
+<div class="container">
+    <header>
+        <h1>Swaminarayan University Privacy Policy</h1>
+    </header>
+
+    <section>
+        <p>Swaminarayan University offers a way to develop mobile applications and ERP systems for Staff and students at both universities through the software department team(Marwadi Technologies). These terms and conditions apply to the SUK Staff Login, SUK student login, SUK Audit App, SUK Courses, SUK Dashboard, SUK Exam, SUK Evaluator, SUK Exam app (hereby referred to as “Application”) for mobile devices that was created by Swaminarayan University (hereby referred to as “Service Provider”, “we”, “us”, “our”) as a Free service. This Privacy Policy applies to all of our Services unless specified otherwise.</p>
+        <p>Upon downloading or utilising the Application, you are automatically agreeing to the following terms. It is strongly advised that you thoroughly read and understand these terms before using the Application. Unauthorised copying, modification of the Application, any part of the Application, or our trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.</p>
+        <p>The Service Provider is dedicated to ensuring that the Application is as beneficial and efficient as possible. As such, they reserve the right to modify the Application or charge for their services at any time and for any reason. The Service Provider assures you that any charges for the Application or its services will be communicated to you.</p>
+        <p>The Application stores and processes personal data that you have provided to the Service Provider to provide the Service. It is your responsibility to maintain the security of your phone and access to the Application. The Service Provider strongly advise against jailbreaking or rooting your phone, which involves removing software restrictions and limitations imposed by the official operating system of your device. Such actions could expose your phone to malware, viruses and malicious programs, compromise your phone’s security features, and may result in the Application not functioning correctly or at all.</p>
+    </section>
+    <section>
+        <p>Please note that the Application utilises third-party services that have their own Terms and Conditions. Below are the links to the Terms and Conditions of the third-party service providers used by the Application:</p>
+        <ul>
+            <li>Google Play Services (https://policies.google.com/terms)</li>
+            <li>Google Analytics for Firebase (https://www.google.com/analytics/terms/).</li>
+            <li>Firebase Crashlytics (https://firebase.google.com/terms/crashlytics)</li>
+            <li>Apple Health Study Services (https://www.apple.com/legal/privacy/apple-health-studies/en-ww)</li>
+        </ul>
+        <p>The Service Provider may wish to update the application at some point. The application is currently available as per the requirements for the operating system (and for any additional systems they decide to extend the availability of the application to) may change, and you will need to download the updates if you want to continue using the application. The Service Provider does not guarantee that it will always update the application so that it is relevant to you and/or compatible with the particular operating system version installed on your device. However, you agree to always accept updates to the application when offered to you. The Service Provider may also wish to cease providing the application and may terminate its use at any time without providing termination notice to you. Unless they inform you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must cease using the application, and (if necessary) delete it from your device.</p>
+    </section>
+
+    <section>
+        <h2>Access to This Information</h2>
+        <p>Only administrators have access to the logged network requests from our services. The log may be shared with others to aid in debugging, but any Personal Information will be removed before that.</p>
+        <p>Encrypted backups of our services may be shared with our selected core developers. The keys and the backups themselves are given to different people, requiring at least two core developers to read a backup.</p>
+        <p>We may be required to share information with the law enforcement of the nations hosting our server</p>
+        <p><strong>Examples of how we collect data this way</strong></p>
+        <ul>
+            <li>Cookies</li>
+            <li>Server logs</li>
+            <li>Other similar technologies</li>
+        </ul>
+        <p><strong>What data do we collect this way:</strong></p>
+        <ul>
+            <li>Technical Data</li>
+            <li>Profile Data</li>
+            <li>Usage Data</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Information We Collect</h2>
+        <p><strong>Personal Information: </strong> We may collect personal information that you provide to us directly when you use our App. This may include:</p>
+        <ul>
+            <li>More recent product features and functionalities are now included.</li>
+            <li>Enhanced details on how we process your data for safety, security, and integrity.</li>
+            <li>Added direct links and permissions used for the mobile app are also provided.</li>
+        </ul>
+        <p><strong>Non-Personal Information: </strong> We may also collect non-personal information about your use of the App, such as:</p>
+        <ul>
+            <li>Device information (e.g., type, model, operating system version)</li>
+            <li>Usage data (e.g., feature usage, interactions with the App)</li>
+            <li>Analytics data (e.g., performance metrics, error logs)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>How We Use Your Information</h2>
+        <p>We may use the information we collect for various purposes, including:</p>
+        <ul>
+            <li>To provide, operate, and maintain the App</li>
+            <li>To improve, personalise, and optimise the App</li>
+            <li>To detect, prevent, and address technical issues</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>How We Share Your Information</h2>
+        <p>We may share your information with third parties only in the following circumstances:</p>
+        <ul>
+            <li>With your consent</li>
+            <li>To comply with legal obligations</li>
+            <li>To protect and defend our rights and property</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Security of Your Information</h2>
+        <p>We take reasonable measures to protect the information we collect from unauthorised access or disclosure. However, no method of transmission over the internet or electronic storage is completely secure.</p>
+    </section>
+
+    <section>
+        <h2>Links to Other Sites</h2>
+        <p> The app may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.</p>
+    </section>
+
+    <section>
+        <h2>Children’s Privacy</h2>
+        <p>Our App does not knowingly collect personal information from children under the age of 13. If we discover that we have collected personal information from a child under 13, we will take steps to delete such information.</p>
+    </section>
+
+    <section>
+        <h2>Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.</p>
+        <p><strong>These terms and conditions are effective as of 2025-01-01</strong></p>
+    </section>
+
+    <section class="contact-box">
+        <h2>Contact Us</h2>
+        <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+        <p><strong>Email:</strong> <a href="mailto:info@swaminarayanuniversity.ac.in">info@swaminarayanuniversity.ac.in</a></p>
+    </section>
+</div>
+
+    <!-- ================= FOOTER ================= -->
+<footer class="university-footer">
+
+    <div class="footer-container">
+
+        <!-- COLUMN 1 -->
+        <div class="footer-col">
+            <img src="\university.png" class="footer-logo" alt="University Logo">
+
+            <div class="contact-item">
+                📞 +91-63576 75561/2/3,18002037800
+            </div>
+
+            <div class="contact-item">
+                📍 Shree Swaminarayan Vishwamangal Gurukul,<br>
+                Ahmedabad-Mehsana Highway, At & Po-Saij,<br>
+                Kalol, Dist. Gandhinagar - 382725, Gujarat
+            </div>
+
+            <div class="contact-item">
+                ✉ info@swaminarayanuniversity.ac.in
+            </div>
+        </div>
+
+        <!-- COLUMN 2 -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="/footer/Quick_Links/About_US.html">About Us</a></li>
+                <li><a href="/footer/Quick_Links/FOQ'S.html">FAQ's</a></li>
+                <li><a href="/footer/Quick_Links/Testimonials.html">Testimonials</a></li>
+                <li><a href="/footer/Quick_Links/Term_of_service.html">Terms Of Service</a></li>
+                <li><a href="/footer/Quick_Links/Privacy_Policy.html">Privacy Policy</a></li>
+                <li><a href="/footer/Quick_Links/Update_News.html">Update News</a></li>
+            </ul>
+        </div>
+
+        <!-- COLUMN 3 -->
+        <div class="footer-col">
+            <h3>Our Campus</h3>
+            <ul>
+                <li><a href="/footer/Our_Campus/Campus_safety.html">Campus Safety</a></li>
+                <li><a href="/footer/Our_Campus/Student_activities.html">Student Activities</a></li>
+                <li><a href="/footer/Our_Campus/Academic_department.html">Academic Department</a></li>
+                <li><a href="/footer/Our_Campus/Planning&Administration.html">Planning & Administration</a></li>
+                <li><a href="/footer/Our_Campus/Office_of_the_chancellor.html">Office Of The Chancellor</a></li>
+                <li><a href="/footer/Our_Campus/Facility_services.html">Facility Services</a></li>
+            </ul>
+        </div>
+
+        <!-- COLUMN 4 -->
+        <div class="footer-col">
+            <h3>Admission Enquiry</h3>
+            <p>Scan the QR Code for Admission Enquiry</p>
+
+            <!-- ✅ UPDATED QR SECTION -->
+            <div class="qr-container">
+                <div class="qr-item">
+                    <img src="/footer/adm_qr1.jpeg" class="qr-code" alt="Admission QR">
+                    <p>Admission QR</p>
+                </div>
+
+                <div class="qr-item">
+                    <img src="/footer/adm_qr2.jpg" class="qr-code" alt="Admission QR">
+                    <p>Brochure QR</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Swaminarayan University | All Rights Reserved.
+    </div>
+
+</footer>
+
+    <!-- ================= FOOTER ================= -->
+<script>
+const tabs = document.querySelectorAll('.program-tab');
+const contents = document.querySelectorAll('.program-content');
+
+tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        contents.forEach(content => content.classList.remove('active'));
+
+        const selected = document.getElementById(tab.dataset.tab);
+        selected.classList.add('active');
+    });
+});
+</script>
+</body>
+</html>     
